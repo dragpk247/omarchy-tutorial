@@ -1,0 +1,78 @@
+#!/bin/bash
+# Omarchy Interactive Learning Tutorial
+
+clear
+echo "=================================================="
+echo "       WELCOME TO THE OMARCHY TUTORIAL!           "
+echo "=================================================="
+echo "Let's learn and practice navigating your Omarchy system."
+echo "Press [Enter] to start Mission 1..."
+read
+
+clear
+echo "=================================================="
+echo " MISSION 1: The App Launcher & Navigation         "
+echo "=================================================="
+echo "In Omarchy, the primary launcher is opened with:"
+echo "   👉 SUPER + SPACE"
+echo ""
+echo "Try pressing SUPER + SPACE right now to open the menu,"
+echo "type 'terminal', and press Enter."
+echo ""
+echo "Press [Enter] when you've completed this mission..."
+read
+
+clear
+echo "=================================================="
+echo " MISSION 2: Window Management                     "
+echo "=================================================="
+echo "Omarchy uses Hyprland to tile windows automatically."
+echo "Key commands to remember:"
+echo "   • SUPER + T          -> Toggle window floating/tiling"
+echo "   • SUPER + Q (or W)   -> Close active window"
+echo "   • SUPER + Arrow Keys -> Move focus between windows"
+echo "   • SUPER + 1 to 9     -> Switch workspaces"
+echo ""
+echo "Press [Enter] to move to Mission 3..."
+read
+
+clear
+echo "=================================================="
+echo " MISSION 3: Universal Copy & Paste                "
+echo "=================================================="
+echo "Unlike standard Linux setups where terminals use"
+echo "Ctrl+Shift+C/V, Omarchy unifies your clipboard:"
+echo "   • SUPER + C          -> Universal Copy"
+echo "   • SUPER + V          -> Universal Paste"
+echo "   • SUPER + CTRL + V   -> Open Clipboard History Manager"
+echo ""
+echo "Press [Enter] to move to Mission 4..."
+read
+
+clear
+echo "=================================================="
+echo " MISSION 4: ASUS Laptop Controls                  "
+echo "=================================================="
+echo "Since you are on an ASUS laptop, you have quick shortcuts:"
+echo "   • SUPER + ALT + K    -> Toggle keyboard backlight"
+echo "   • SUPER + ALT + B    -> Toggle battery limit (80%/100%)"
+echo "   • SUPER + ALT + R    -> Cycle fan/performance profile"
+echo ""
+echo "Press [Enter] to move to Mission 5..."
+read
+
+clear
+echo "=================================================="
+echo " MISSION 5: System Bar & Keybind Auto-Healing     "
+echo "=================================================="
+echo "You can check or reload your keybindings anytime via:"
+echo "  1. The Touch & Input menu on your top bar (click the icon)"
+echo "     and select 'Reload & Check Keybinds'."
+echo "  2. Automatically on every boot and wake-from-sleep!"
+echo ""
+echo "=================================================="
+echo "      🎉 TUTORIAL COMPLETE! YOU'RE READY!         "
+echo "=================================================="
+echo "Check your home folder anytime for the full cheat sheet:"
+echo "📂 ~/Omarchy_Keybindings_Cheat_Sheet.md"
+echo ""
